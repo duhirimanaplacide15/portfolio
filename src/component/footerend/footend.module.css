@@ -1,0 +1,93 @@
+
+.container{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    line-height: 1.1;
+    
+}
+
+.name h2,p,.h2{
+    font-size:clamp(5px,2vw,15px);
+}
+.h2{
+    color: rgb(67, 67, 143);
+}
+.sub{
+    display: flex;
+    gap: 5px;
+    align-items: last baseline;
+}
+
+.image{
+    display: flex;
+    width: 20%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.image1{
+    border: 1px solid rgb(26, 40, 64) ;
+    height: 5vh;
+    width: 15%;
+    background:rgb(16, 24, 38) ;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.image1 img{
+    width: 20px;
+}
+
+.reserve{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(5px,2vw,15px);
+}
+@media(max-width:766px){
+    .image1{
+        width: 20%;
+    }
+}
+@media(max-width:605px){
+    .image1{
+    width: 25%;
+}
+  .name{
+    line-height: 0.1;
+    height: 7vh;
+    
+}
+}
+@media(max-width:500px){
+    .image1{
+    width: 33%;
+}
+
+}
+@media(max-width:346px){
+    .image1{
+    width: 30%;
+    height: 3vh;
+}
+.image1 img{
+    width: 10px;
+}
+ .image{
+    gap: 5px;
+}
+}
+

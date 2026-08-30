@@ -1,0 +1,132 @@
+*{
+    box-sizing: border-box;
+}
+
+.servicecontainer{
+    margin-top: 8%;
+}
+
+.container h3{
+    font-size: clamp(5px,1vw,15px);
+    font-family:  Arial Black;
+    color: rgb(17, 57, 150);
+}
+
+.container h2{
+    font-size: clamp(10px,2vw,20px);
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 98%;
+    margin-left: 1%;
+}
+
+.card1{
+    border: 3px solid  rgb(25, 39, 63);
+    width: 21%;
+    height: 38vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: rgb(16, 24, 38);
+    border-radius: 5px;
+}
+
+ .image{
+    width: 95%;
+    margin-left: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+ }
+.image h3{
+    font-size: clamp(5px,1.3vw,15px);
+}
+ .image img{
+    width: 25%;
+ }
+
+
+.paragraph{
+    width: 95%;
+    margin-left: 2%;
+    display: flex;
+    flex-direction: column;
+    overflow-wrap: anywhere;
+    text-align: left;
+    height: 30vh;
+    font-family: Arial Narrow;
+    line-height: 1.5;
+}
+
+@media(max-width:989px){
+    .image h3{
+        font-size: 10px;
+    }
+    .card1{
+        width: 24%;
+    }
+}
+@media(max-width:744px){
+    .card1{
+     height: 35vh;
+     width: 24%;
+}
+  .paragraph p{
+        font-size: 15px;
+      }
+}
+
+@media(max-width:693px){
+    .image h3{
+        font-size: 7px;
+    }
+    .paragraph p{
+        font-size: 13px;
+    }
+
+}
+
+@media(max-width:525px){
+    .paragraph p{
+        font-size: 13px;
+    }
+}
+@media(max-width:508px){
+    .card{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;
+        width: 95%;
+        margin-left: 2.5%;
+    }
+    .card1{
+        width: 100%;
+        
+    }
+    .image h3{
+    font-size: clamp(3px,2.7vw,20px);
+}
+.paragraph p{
+        font-size: 15px;
+    }
+}
+
+@media(max-width:328px){
+     .card{
+       display: flex;
+       flex-direction: column;
+       width: 90%;
+       margin-left: 5%;
+    }
+    .card1{
+        height: 30vh;
+        
+    }
+    .paragraph p{
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,159 @@
+
+*{
+    box-sizing: border-box;
+}
+.homecontainer{
+    
+    background-image:url(../../assets/wallperpersnow.jpg); 
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    opacity: 0.5;
+}
+
+.container{
+   
+    display: flex;
+    justify-content: space-between;
+}
+
+.words{
+    width: 54%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: white;
+    margin-left: 1%;
+}
+
+.p2{
+    color: blue;
+    font-weight: bolder;
+    font-size: clamp(5px,2.1vw,20px);
+}
+.name{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 90%;
+}
+.name h2{
+    font-size:clamp(10px,5vw,60px);
+}
+.name p{
+    font-size: clamp(10px,3vw,29px);
+    font-weight: 500;
+}
+.subwords{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin-top: 3%;
+}
+.button{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 7%;
+}
+
+.button button{
+    width: 48%;
+    height: 9vh;
+    background: none;
+    display: flex;
+    align-items: flex-start;
+    font-size: clamp(5px,2.2vw,30px);
+    border-radius: 5px;
+    border:0px;
+    border: 3px solid rgb(0, 147, 253);
+}
+.button .button1{
+    background: rgb(0, 147, 253);
+}
+
+.p1{
+    margin-top: 3%;
+}
+.image{
+    width: 45%;
+    background-image:url(../../assets/dev.png) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 50% 100%;
+
+}
+
+.company{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2%;
+}
+
+.company img{
+    width: 15%;
+}
+
+@media(max-width:926px){
+    .button button{
+    padding: 8px;
+}
+}
+@media(max-width:666px){
+    .button button{
+     height: 5vh;
+     padding: 1px;
+     font-size: 10px;
+}
+.name{
+    line-height: 0.1;
+    height: 7vh;
+
+}
+.name h2{
+    font-size: 19px;
+}
+.name p{
+    font-size: 8px;
+}
+.subwords{
+   line-height: 1.2;
+   margin-top: 2%;
+}
+}
+
+
+@media(max-width:435px){
+    .button button{
+     font-size: 7px;
+     height: 4vh;
+}
+}
+@media(max-width:320px){
+    .button button{
+     font-size: 5px;
+     height: 3vh;
+}
+.name h2{
+    font-size: 15px;
+}
+.name p{
+    font-size: 10px;
+}
+}
+
+@media(max-width:267px){
+     .button button{
+     font-size: 3px;
+     height: 2.5vh;
+     border-radius: 4px;
+}
+.subwords p{
+    
+    font-size: 4px;
+}
+
+}

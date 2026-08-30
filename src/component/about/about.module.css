@@ -1,0 +1,378 @@
+
+
+.aboutcontainer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4%;
+   
+}
+
+.container1{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 2%;
+}
+
+.container1 h2{
+    font-size: clamp(9px,1vw,20px);
+    font-family:  Arial Black;
+    color: rgb(17, 57, 150);
+}
+.name1{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.name1 h2{
+     color: rgb(230, 226, 226);
+     font-size: clamp(10px,3vw,20px);
+     line-height: 0.9;
+     font-weight: lighter;
+}
+
+.name2{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin-top: 2%;
+}
+.name2 p{
+     text-align: left; 
+     overflow-wrap: anywhere; 
+    font-size:15px;
+    color: rgb(182, 182, 182);
+    line-height: 1.3;
+    font-family: Arial Narrow;
+}
+.icon{
+    width: 100%;
+    margin-top: 4%;
+}
+.name3{
+    display: flex;
+    justify-content: space-between;
+}
+.name3 .icon1{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.name3 .icon2{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.name3 .icon1 img{
+    width: 7%;
+}
+
+.name3 .icon2 img{
+    width: 7%;
+}
+
+.icon1 p{
+    font-size: 12px;
+}
+.icon2 p{
+    font-size: 12px;
+}
+.name4{
+    display: flex;
+    width: 96.8%;
+    justify-content: space-between;
+}
+.name4 .icon1{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+.name4 .icon2{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.name4 .icon1 img{
+    width: 7%;
+}
+
+.name4 .icon2 img{
+    width: 7%;
+}
+
+.container2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 47.9%;
+}
+.card{
+    width: 55%;
+    display: flex;
+    flex-direction: column ;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgb(16, 24, 38);
+
+}
+
+ .location{
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: last baseline;
+    padding: 13px;
+    border-bottom: 1px solid rgb(88, 87, 87);
+    font-family: Forte;
+}
+.loc{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+
+.motive{
+    width: 80%;
+    height: 7vh;
+    margin-top: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(700deg,rgb(22, 22, 147),rgb(20, 49, 20));
+    border-radius: 5px;
+}
+
+.motive p{
+    font-size: clamp(5px,1.5vw,15px);
+    font-family: Forte;
+}
+
+@media(max-width:989px){
+    .name4{
+        width: 95.4%;
+    }
+}
+
+@media(max-width:880px){
+    .name2 p{
+    font-size: 10px;
+}
+ .location{
+    padding:15px;
+}
+.loc p{
+    font-size: 12px;
+    line-height: 1.2;
+}
+.icon1 p{
+    font-size: 10px;
+}
+.icon2 p{
+    font-size: 10px;
+}
+}
+
+@media(max-width:695px){
+    .loc p{
+    font-size: 10px;
+}
+.icon1 p{
+    font-size: 8px;
+}
+.icon2 p{
+    font-size: 8px;
+}
+.name1 h2{
+    font-size: 15px;
+}
+.card{
+   
+    width: 75%;
+
+}
+}
+@media(max-width:622px){
+   .loc p{
+    font-size: 8px;
+}
+  .location img{
+    width: 9%;
+  }
+  .location{
+    padding: 15px;
+}
+    .card{
+    
+        width: 75%;
+
+    }
+ 
+.motive{
+    height: 4vh;
+}
+.name1 h2{
+     line-height: 0.8;
+     
+}
+}
+
+@media(max-width:504px){
+    .name2 p{
+      font-size: 8px;
+}
+.location{
+    padding: 14px;
+}
+.icon1 p{
+    font-size: 5px;
+}
+.icon2 p{
+    font-size: 5px;
+}
+.name1 h2{
+      font-size: 10px;
+     line-height: 0.4;
+     
+}
+ .location{
+    padding: 8px;
+}
+.name3 .icon1{
+    width: 80px;
+    height: 10px;
+}
+.name3 .icon2{
+   width: 80px;
+    height: 10px;
+}
+.name4{
+    width: 98%;
+}
+ .name4 .icon1{
+    width: 80px;
+    height: 10px;
+}
+.name4 .icon2{
+   width: 80px;
+    height: 10px;
+}
+}
+@media(max-width:414px){
+    .name2 p{
+    font-size:6px;
+}
+ .location{
+    padding: 7px;
+}
+    .name3 .icon1{
+    width: 80px;
+    height: 10px;
+}
+.name3 .icon2{
+   width: 80px;
+    height: 10px;
+}
+.name4{
+    width: 97.1%;
+}
+ .name4 .icon1{
+    width: 80px;
+    height: 10px;
+}
+.name4 .icon2{
+   width: 80px;
+    height: 10px;
+}
+}
+
+@media(max-width:332px){
+   .loc p{
+    font-size: 6px;
+    font-family: Arial Rounded MT Bold;
+}
+ .location{
+    padding: 7px;
+}
+.name2 p{
+      font-size: 5px;
+}
+.motive{
+    height: 2vh;
+    border: 2px;
+}
+.motive p{
+     
+    font-family: Arial Narrow;
+    font-size: 5px;
+}
+}
+
+@media(max-width:289px){
+     .location{
+    padding: 8px;
+}
+.name3{
+    display: block;
+    justify-content: space-between;
+}
+.name3 .icon1{
+    justify-content: flex-start;
+}
+.name3 .icon2{
+   justify-content: flex-start;
+}
+.name4{
+    display: block;
+    margin-top: 5px;
+}
+ .name4 .icon1{
+    justify-content: flex-start;
+}
+.name4 .icon2{
+    justify-content: flex-start;
+} 
+.name2 p{
+      font-size: 4.8px;
+}  
+}
+
+@media(max-width:267px){
+    .motive{
+        width: 90%;
+    }
+    .motive p{
+        font-size: 3px;
+    }
+    .name1 h2{
+     font-size: 7px;
+     line-height: 0.3;
+}
+.loc p{
+    font-size: 3px;
+}
+ .location{
+    padding: 13px;
+}
+.card{
+    width: 90%;
+}
+.name2 p{
+      font-size: 3.5px;
+}
+}

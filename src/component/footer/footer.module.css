@@ -1,0 +1,66 @@
+
+.maincontainer{
+    height: 25vh;
+    background-image: url(../../assets/city.jpg);
+    background-position:center;
+    background-size: 100% 100%;
+    opacity: 0.7;
+    margin-top: 8%;
+}
+
+.container h2{
+    font-size: clamp(10px,3vw,30px);
+}
+
+.container p{
+    color: rgb(230, 232, 234);
+    font-size: clamp(7px,1.5vw,15px);
+}
+
+.container button{
+    width: 12%;
+    height: 6vh;
+    background:rgb(0, 147, 253) ;
+    border-radius: 5px;
+    border: none;
+    font-size: clamp(5px,1.4vw,13px);
+}
+
+@media(max-width:766px){
+    .container button{
+      height: 5vh;
+}
+    .container p{
+    font-size: 10px;
+    line-height: 1.8;
+}
+.maincontainer{
+    height: 20vh;
+}
+}
+
+@media(max-width:468px){
+    .container button{
+        width: 20%;
+      height: 5vh;
+      margin-top: 3%;
+      font-size: 8px;
+}
+}
+@media(max-width:331px){
+    .container button{
+      width: 30%;
+      height: 4vh;
+      margin-top: 6%;
+      font-size: 8px;
+}
+ .container p{
+    font-size: 8px;
+    line-height: 1.8;
+}
+}
+@media(max-width:217px){
+    .container button{
+        font-size: 5px;
+}
+}

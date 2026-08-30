@@ -1,0 +1,102 @@
+
+.maincontainer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.container1{
+    display: flex;
+    flex-direction: column;
+    margin-left: 2%;
+    align-items: flex-start;
+}
+
+
+.name{
+    display: flex;
+    gap: 7px;
+    height: 5vh;
+}
+.name1{
+    font-size: 17px;
+}
+.name2{
+  color: rgb(67, 67, 143);
+  font-size: 17px;
+}
+
+.name3{
+    font-size: clamp(5px,1.2vw,10.7px);
+    color: rgb(193, 190, 190);
+    font-weight: 700;
+}
+.container2{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+   align-items: center;
+    margin-right: 0.5%;
+}
+
+.container2 button{
+    background: rgb(20, 75, 110);
+    border: none;
+    height: 4vh;
+    border-radius: 5px;
+    font-family: Forte;
+}
+
+.container2 a{
+    font-size: clamp(10px,1.5vw,17px);
+    font-family: Bahnschrift SemiBold;
+    text-decoration: none;
+    color: white;
+}
+
+@media(max-width:583px){
+    .name{
+    gap: 7px;
+    height: 4vh;
+}
+  .name1{
+    font-size:clamp(5px,2.5vw,15px);
+    
+}
+.name2{
+  font-size:clamp(5px,2.5vw,15px);
+}
+.container2{
+    gap: 6px;
+}
+.container2 button{
+    height: 3vh;
+    font-size: clamp(5px,2vw,15px);
+}
+}
+
+@media(max-width:431px){
+    .container2{
+    gap: 3px;
+}
+.container2 a{
+    font-size: clamp(5px,1.8vw,15px);
+}
+.container2 button{
+    height: 2vh;
+}
+ .name{
+    gap: 7px;
+    height: 2.3vh;
+}
+}
+
+@media(max-width:267px){
+    .name{
+    height: 2vh;
+} 
+.name3{
+    font-size: 3px;
+   
+}
+
+}
